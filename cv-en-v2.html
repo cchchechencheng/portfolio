@@ -50,19 +50,29 @@
   .skills-value { color: #333; }
 
   .languages { display: flex; gap: 24px; font-size: 9.5pt; margin-top: 8px; }
+  .lang-item { white-space: nowrap; }
   .lang-item strong { font-weight: 600; }
 
   @page {
     size: A4;
-    margin: 12mm 14mm;
+    margin: 10mm 11mm;
   }
 
   @media print {
-    body { margin: 0; padding: 0; max-width: 100%; line-height: 1.42; }
-    .contact { margin-bottom: 20px; }
-    .grid { gap: 32px; margin-bottom: 0; }
-    h2 { margin-bottom: 10px; padding-bottom: 4px; }
-    .entry { margin-bottom: 11px; }
+    body { margin: 0; padding: 0; max-width: 100%; font-size: 8.5pt; line-height: 1.38; }
+    h1 { font-size: 19pt; }
+    .subtitle { font-size: 10pt; margin-bottom: 10px; }
+    .contact { font-size: 8.2pt; margin-bottom: 16px; }
+    .grid { gap: 26px; margin-bottom: 0; }
+    h2 { font-size: 8.8pt; margin-bottom: 8px; padding-bottom: 3px; }
+    .entry { margin-bottom: 9px; }
+    .entry-title { font-size: 9pt; }
+    .entry-date { font-size: 8.2pt; }
+    .entry-sub { font-size: 8.2pt; margin-bottom: 2px; }
+    .entry-body { font-size: 8.4pt; }
+    .entry-body li { margin-bottom: 2px; }
+    .skills-grid { grid-template-columns: 104px 1fr; gap: 3px 12px; font-size: 8.3pt; }
+    .languages { gap: 18px; font-size: 8.4pt; margin-top: 6px; }
   }
 </style>
 </head>
@@ -108,7 +118,7 @@
       <div class="entry-header">
         <span class="entry-title">Sinotrans Air Transportation GmbH (Xiaomi Logistics)</span>
       </div>
-      <div class="entry-sub">Interaction &amp; Systems Design Intern | May 2026 – Jul 2026</div>
+      <div class="entry-sub">Interaction &amp; Systems Design Intern | May – Jul 2026</div>
       <div class="entry-body" style="margin-bottom: 8px;">
         <ul>
           <li>Evaluated the Warehouse Management System (WMS) interface and system-generated operational documents for usability, consistency, and human–system interaction across semi-automated workflows.</li>
@@ -116,7 +126,7 @@
           <li>Conceived and prototyped user-centered digital tools bridging manual floor operations and digital systems for scalable workflow optimization.</li>
         </ul>
       </div>
-      <div class="entry-sub">Working Student, Logistics Operations | Oct 2025 – Dec 2025</div>
+      <div class="entry-sub">Working Student, Logistics Operations | Oct – Dec 2025</div>
       <div class="entry-body">
         <ul>
           <li>Gained hands-on operational insight into international tech supply chains, order fulfillment, and daily warehouse workflows.</li>
